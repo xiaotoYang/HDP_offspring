@@ -38,9 +38,6 @@ Run the notebooks in numerical order, with the cohort folder as the working dire
 
 `synthetic_data/` holds randomly generated versions of all the input files except the two that PE notebook 1 creates. No patient data were used to make them, and the parameters are made up, so **the results have no clinical meaning** and will not match the paper.
 
-From the repository root (`-n` avoids overwriting existing files):
-
-Executed copies are saved in `executed/`, leaving the original notebooks unchanged. To regenerate the files, run `python make_synthetic_data.py`.
 
 ### Input files
 
