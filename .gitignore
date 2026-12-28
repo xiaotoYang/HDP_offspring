@@ -1,0 +1,25 @@
+# Patient-level data and derived tables: never commit
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.pkl
+*.zip
+
+# Generated figures and results
+*.png
+*.pdf
+KM_curves/
+executed/
+
+# Backups, logs, environments
+*.bak
+*.log
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Exception: fully synthetic example inputs
+!synthetic_data/*/*.csv
